@@ -1,0 +1,8 @@
+{
+  "title": "Child Consultation Triage (Prototype)",
+  "question_prompt": "Are you safe right now?",
+  "yes": "Yes",
+  "no": "No",
+  "suggest_police": "This looks potentially dangerous. We recommend contacting the police.",
+  "suggest_counsel": "Would you like to talk to a counselor first?"
+}

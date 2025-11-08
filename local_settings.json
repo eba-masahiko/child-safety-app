@@ -1,0 +1,26 @@
+{
+  "organization_name": "全国共通（デフォルト）",
+  "language_default": "ja",
+  "available_languages": [
+    "ja",
+    "en"
+  ],
+  "report_targets": [
+    {
+      "id": "police",
+      "label_ja": "警察（緊急）",
+      "tel": "110"
+    },
+    {
+      "id": "lifeline",
+      "label_ja": "いのちの電話",
+      "tel": "0570070033"
+    },
+    {
+      "id": "jidou",
+      "label_ja": "児童相談所",
+      "url": "https://www.city.example/jidou"
+    }
+  ],
+  "storage_policy_default": "none"
+}
